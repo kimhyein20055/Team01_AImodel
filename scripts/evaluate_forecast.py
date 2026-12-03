@@ -38,6 +38,8 @@ from src.spread import analyze_pair
 def evaluate_model(spread: pd.Series, model_name: str, horizon: int, num_origins: int, stride: int) -> dict:
     """Run the rolling-origin evaluation for one model and return its metrics."""
     forecaster = build_forecaster(model_name)
+    if hasattr(forecaster, "load"):
+        forecaster.load()
     absolute_errors, inside_band, direction_hits, call_times = [], [], [], []
 
     last_origin = len(spread) - horizon
