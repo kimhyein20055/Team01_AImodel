@@ -1,0 +1,53 @@
+{
+  "_comment": "Curated US peer universe grouped as sector -> industry -> tickers. Sector names follow the yfinance 'sector' field so unknown tickers can be mapped automatically.",
+  "Technology": {
+    "Semiconductors": ["NVDA", "AMD", "AVGO", "QCOM", "INTC", "TXN", "MU", "ADI", "MRVL", "NXPI", "ON", "MCHP"],
+    "Software - Infrastructure": ["MSFT", "ORCL", "ADBE", "PANW", "CRWD", "FTNT", "SNPS", "CDNS", "ZS"],
+    "Software - Application": ["CRM", "NOW", "INTU", "WDAY", "ADSK", "TEAM", "DDOG", "SNOW"],
+    "Consumer Electronics & Hardware": ["AAPL", "DELL", "HPQ", "HPE", "SMCI", "ANET", "CSCO"]
+  },
+  "Communication Services": {
+    "Internet Content & Information": ["GOOGL", "META", "PINS", "SNAP", "RDDT"],
+    "Entertainment & Media": ["NFLX", "DIS", "WBD", "SPOT", "ROKU"],
+    "Telecom Services": ["T", "VZ", "TMUS", "CMCSA", "CHTR"]
+  },
+  "Consumer Cyclical": {
+    "Internet Retail": ["AMZN", "EBAY", "ETSY", "BABA", "JD", "PDD"],
+    "Auto Manufacturers": ["TSLA", "F", "GM", "RIVN", "LCID", "TM"],
+    "Restaurants": ["MCD", "SBUX", "CMG", "YUM", "DPZ", "QSR"],
+    "Home Improvement & Apparel": ["HD", "LOW", "NKE", "LULU", "TJX", "ROST"]
+  },
+  "Consumer Defensive": {
+    "Discount Stores": ["WMT", "COST", "TGT", "DG", "DLTR", "BJ"],
+    "Beverages": ["KO", "PEP", "KDP", "MNST", "STZ"],
+    "Household Products": ["PG", "CL", "KMB", "CHD", "CLX"]
+  },
+  "Financial Services": {
+    "Banks - Diversified": ["JPM", "BAC", "WFC", "C", "USB", "PNC"],
+    "Capital Markets": ["GS", "MS", "SCHW", "RJF", "IBKR"],
+    "Credit Services": ["V", "MA", "AXP", "COF", "PYPL", "SYF"]
+  },
+  "Healthcare": {
+    "Drug Manufacturers": ["LLY", "JNJ", "PFE", "MRK", "ABBV", "BMY", "AMGN", "GILD"],
+    "Medical Devices": ["ABT", "MDT", "SYK", "BSX", "ISRG", "EW"],
+    "Healthcare Plans": ["UNH", "ELV", "CI", "HUM", "CNC", "CVS"]
+  },
+  "Energy": {
+    "Oil & Gas Integrated": ["XOM", "CVX", "SHEL", "BP", "TTE"],
+    "Oil & Gas E&P": ["COP", "EOG", "DVN", "OXY", "FANG", "APA"]
+  },
+  "Industrials": {
+    "Aerospace & Defense": ["BA", "LMT", "RTX", "NOC", "GD", "GE"],
+    "Railroads & Logistics": ["UNP", "CSX", "NSC", "UPS", "FDX"],
+    "Farm & Heavy Machinery": ["CAT", "DE", "PCAR", "CMI", "AGCO"]
+  },
+  "Utilities": {
+    "Utilities - Regulated Electric": ["NEE", "DUK", "SO", "D", "AEP", "EXC", "XEL"]
+  },
+  "Real Estate": {
+    "REITs": ["PLD", "AMT", "EQIX", "CCI", "SPG", "O", "PSA"]
+  },
+  "Basic Materials": {
+    "Chemicals & Mining": ["LIN", "APD", "SHW", "ECL", "FCX", "NEM", "DOW"]
+  }
+}

@@ -1,0 +1,19 @@
+# Core AI model: Amazon Chronos / Chronos-Bolt (pre-trained time-series foundation model)
+# Weights are downloaded automatically from the HuggingFace Hub on first run.
+torch>=2.2
+chronos-forecasting>=2.0,<3.0
+
+# Market data
+yfinance>=0.2.54
+
+# Numerical / statistics
+numpy>=1.26
+pandas>=2.1
+statsmodels>=0.14
+
+# Visualization and user application
+plotly>=5.20
+streamlit>=1.35
+
+# Testing
+pytest>=8.0

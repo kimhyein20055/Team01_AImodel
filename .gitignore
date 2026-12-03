@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded price data cache is kept small on purpose; uncomment to ignore it
+# data/cache/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
