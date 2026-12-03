@@ -54,7 +54,7 @@ def _download_close_prices(tickers: List[str], period: str, interval: str) -> pd
         auto_adjust=True,   # adjust for splits / dividends
         progress=False,
         group_by="column",
-        threads=True,
+        threads=False,
     )
     if raw_prices is None or raw_prices.empty:
         return pd.DataFrame()
