@@ -15,5 +15,9 @@ statsmodels>=0.14
 plotly>=5.20
 streamlit>=1.46
 
+# Analysis notebook
+matplotlib>=3.8
+jupyter>=1.0
+
 # Testing
 pytest>=8.0
