@@ -112,6 +112,9 @@ def rank_pairs(prices: pd.DataFrame, target: str, candidates: List[str]) -> pd.D
             coint_pvalue = 1.0
         # hedge ratio and mean-reversion speed of the resulting spread
         hedge_ratio, intercept = estimate_hedge_ratio(log_prices[target], log_prices[peer])
+        # a valid pair must move in the same direction: skip peers with a non-positive hedge ratio
+        if hedge_ratio <= 0:
+            continue
         pair_spread = compute_spread(log_prices[target], log_prices[peer], hedge_ratio, intercept)
         spread_half_life = half_life(pair_spread)
 

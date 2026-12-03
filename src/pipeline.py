@@ -80,7 +80,7 @@ def run_pipeline(
     pair_table = rank_pairs(prices, ticker, candidates)
     best_peer = select_best_peer(pair_table)
     if best_peer is None:
-        raise ValueError("None of the peer candidates had usable price data.")
+        raise ValueError("No suitable peer found: candidates had no usable data or a non-positive hedge ratio.")
     coint_pvalue = float(pair_table.loc[pair_table["peer"] == best_peer, "coint_pvalue"].iloc[0])
 
     # ---- Step 4: spread statistics ----
