@@ -32,6 +32,7 @@ def parse_arguments() -> argparse.Namespace:
     )
     parser.add_argument("--horizon", type=int, default=7, help="forecast horizon in hourly bars (7 ~ 1 trading day)")
     parser.add_argument("--entry-z", type=float, default=2.0, help="z-score threshold to open a trade")
+    parser.add_argument("--min-revert", type=float, default=0.6, help="minimum P(revert) required by the AI filter")
     parser.add_argument("--offline", action="store_true", help="use cached CSV data only (no network)")
     parser.add_argument("--backtest", action="store_true", help="also run the walk-forward backtest")
     return parser.parse_args()
@@ -89,7 +90,7 @@ def main() -> int:
         from src.backtest import compare_strategies
 
         print_section("Backtest (walk-forward, last 60% of the month)")
-        print(compare_strategies(result.prices, analysis.ticker_a, analysis.ticker_b, forecaster=forecaster).to_string(index=False))
+        print(compare_strategies(result.prices, analysis.ticker_a, analysis.ticker_b, forecaster=forecaster, min_revert_probability=arguments.min_revert).to_string(index=False))
 
     print(f"\n{DISCLAIMER}")
     return 0
