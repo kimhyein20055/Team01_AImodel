@@ -91,6 +91,7 @@ def generate_recommendation(
         else 0.0
     )
     ai_confirms = revert_prob >= min_revert_probability
+    model_label = forecast.model_name.split("/")[-1]  # e.g. "chronos-bolt-small"
     pair_is_cointegrated = coint_pvalue is None or coint_pvalue < 0.05
 
     # ---- Block 2: apply the trading rule ----
@@ -100,19 +101,19 @@ def generate_recommendation(
             action_a, action_b = "SELL", "BUY"
             reason = (
                 f"{ticker_a} is expensive relative to {ticker_b} (z = {current_z:+.2f}). "
-                f"Chronos expects the spread to narrow (P(revert) = {revert_prob:.0%}, "
+                f"{model_label} expects the spread to narrow (P(revert) = {revert_prob:.0%}, "
                 f"expected z after {forecast.horizon}h = {expected_z:+.2f})."
             )
         else:
             action_a, action_b = "BUY", "SELL"
             reason = (
                 f"{ticker_a} is cheap relative to {ticker_b} (z = {current_z:+.2f}). "
-                f"Chronos expects the spread to recover (P(revert) = {revert_prob:.0%}, "
+                f"{model_label} expects the spread to recover (P(revert) = {revert_prob:.0%}, "
                 f"expected z after {forecast.horizon}h = {expected_z:+.2f})."
             )
     elif abs(current_z) >= entry_z:
         reason = (
-            f"The spread is wide (z = {current_z:+.2f}) but Chronos does not confirm a reversion "
+            f"The spread is wide (z = {current_z:+.2f}) but {model_label} does not confirm a reversion "
             f"(P(revert) = {revert_prob:.0%} < {min_revert_probability:.0%}). Wait for confirmation."
         )
     elif abs(current_z) >= watch_z:
