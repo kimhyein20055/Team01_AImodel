@@ -186,7 +186,7 @@ stock-spread-ai/
 
 - One month of hourly data is a short window. Cointegration found in it may not hold later.
 - Yahoo Finance data is unofficial and can have gaps or delays.
-- The backtest ignores slippage, short-selling costs and market hours beyond a flat cost per trade.
+- The backtest ignores slippage, trading costs and market hours beyond a flat cost per trade.
 - Chronos is used zero-shot. It was not fine-tuned on financial spreads.
 
 ## 9. Team
@@ -194,7 +194,7 @@ stock-spread-ai/
 | Member | Role | Responsibilities |
 |---|---|---|
 | Hyein Kim ([@kimhyein20055](https://github.com/kimhyein20055)) | AI Model & Implementation | Model selection (Chronos-Bolt), model integration and inference pipeline, model analysis and evaluation, app development |
-| MinyongShin ([@forsourpus](https://github.com/forsourpush)) | Idea & Presentation | Service idea and pair-trading strategy design, peer universe (sector/industry) definition, demo materials, presentation |
+| MinyongShin ([@forsourpush](https://github.com/forsourpush)) | Idea & Presentation | Service idea and pair-trading strategy design, peer universe (sector/industry) definition, app interface improvements for readability, demo materials, presentation |
 
 ## License & credits
 
