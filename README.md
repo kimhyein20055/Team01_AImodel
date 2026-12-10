@@ -5,7 +5,6 @@
 > time-series foundation model, whether the gap is likely to close. The answer is a simple
 > **BUY / SELL / HOLD** recommendation.
 
-<!-- TODO(team): record the Streamlit demo and save it as assets/demo.gif -->
 ![demo](assets/demo.gif)
 
 > ⚠️ Educational project for EF2039. **This is not financial advice.**
