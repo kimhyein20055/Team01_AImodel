@@ -99,8 +99,8 @@ Confidence is **High** when P(revert) ≥ 75% and the pair is cointegrated (p < 
 ## 5. Installation
 
 ```bash
-git clone https://github.com/<your-account>/stock-spread-ai.git
-cd stock-spread-ai
+git clone https://github.com/kimhyein20055/Team01_AImodel.git
+cd Team01_AImodel
 
 # Option A: conda
 conda env create -f environment.yml
