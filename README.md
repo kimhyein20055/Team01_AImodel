@@ -194,7 +194,7 @@ stock-spread-ai/
 | Member | Role | Responsibilities |
 |---|---|---|
 | Hyein Kim ([@kimhyein20055](https://github.com/kimhyein20055)) | AI Model & Implementation | Model selection (Chronos-Bolt), model integration and inference pipeline, model analysis and evaluation, app development |
-| MinyongShin ([@forsourpus]) | Idea & Presentation | Service idea and pair-trading strategy design, peer universe (sector/industry) definition, demo materials, presentation |
+| MinyongShin ([@forsourpus](https://github.com/forsourpush)) | Idea & Presentation | Service idea and pair-trading strategy design, peer universe (sector/industry) definition, demo materials, presentation |
 
 ## License & credits
 
